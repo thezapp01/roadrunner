@@ -409,8 +409,8 @@ github.com/roadrunner-server/resetter/v5 v5.1.7 h1:psuQWWUHb2s8PhZc2yTmtxcfEbKRK
 github.com/roadrunner-server/resetter/v5 v5.1.7/go.mod h1:7qrAJbaPrmSTNIY49jab85O8dYrPD5H+R6fa9gbuunw=
 github.com/roadrunner-server/rpc/v5 v5.1.7 h1:HjPSc9d5zEGa7eKg6JmNLOkEs7WSHru+7hAgQWrwV5o=
 github.com/roadrunner-server/rpc/v5 v5.1.7/go.mod h1:3UJDWe2nol8m3MiycJsEphWJNumRyFxxmp66Q4l7F+g=
-github.com/roadrunner-server/send/v5 v5.1.4 h1:lEUdbYK63Fv0du0I2WUUKgNpWrmcYlPBw4iKWVarA2s=
-github.com/roadrunner-server/send/v5 v5.1.4/go.mod h1:QTO8M4Q7p4tM0O/pRcvvP5Ykh6o6BDlbDGoB+bek5pw=
+github.com/roadrunner-server/send/v5 v5.1.5 h1:OPR3oKSEjvMz3wrd24byuevkmWieNjoBYaYw4zsI+Mk=
+github.com/roadrunner-server/send/v5 v5.1.5/go.mod h1:CVBBcELOGIvmPVPEr+eAyy1eDufQ6E0pAdwEk70jWrE=
 github.com/roadrunner-server/server/v5 v5.2.8 h1:vBli56biRX9otj5GBR9zapvlpgcv3L03nj9q851rQpE=
 github.com/roadrunner-server/server/v5 v5.2.8/go.mod h1:kYDVOum3BLCdFqnMyalRvU833ZSge1LBEQ4IAQopLFE=
 github.com/roadrunner-server/service/v5 v5.1.7 h1:9HGAkJmrZYIpsQvYXkBRyi8q698KQemCep6SxkhEIOo=

@@ -43,7 +43,7 @@ require (
 	github.com/roadrunner-server/redis/v5 v5.1.8
 	github.com/roadrunner-server/resetter/v5 v5.1.7
 	github.com/roadrunner-server/rpc/v5 v5.1.7
-	github.com/roadrunner-server/send/v5 v5.1.4
+	github.com/roadrunner-server/send/v5 v5.1.5
 	github.com/roadrunner-server/server/v5 v5.2.8
 	github.com/roadrunner-server/service/v5 v5.1.7
 	github.com/roadrunner-server/sqs/v5 v5.1.7
