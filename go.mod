@@ -30,7 +30,7 @@ require (
 	github.com/roadrunner-server/jobs/v5 v5.1.7
 	github.com/roadrunner-server/kafka/v5 v5.2.3
 	github.com/roadrunner-server/kv/v5 v5.2.7
-	github.com/roadrunner-server/lock/v5 v5.1.7
+	github.com/roadrunner-server/lock/v5 v5.1.8
 	github.com/roadrunner-server/logger/v5 v5.1.7
 	github.com/roadrunner-server/memcached/v5 v5.1.7
 	github.com/roadrunner-server/memory/v5 v5.2.7
