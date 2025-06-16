@@ -26,7 +26,7 @@ require (
 	github.com/roadrunner-server/gzip/v5 v5.1.7
 	github.com/roadrunner-server/headers/v5 v5.1.7
 	github.com/roadrunner-server/http/v5 v5.2.6
-	github.com/roadrunner-server/informer/v5 v5.1.7
+	github.com/roadrunner-server/informer/v5 v5.1.8
 	github.com/roadrunner-server/jobs/v5 v5.1.7
 	github.com/roadrunner-server/kafka/v5 v5.2.3
 	github.com/roadrunner-server/kv/v5 v5.2.7

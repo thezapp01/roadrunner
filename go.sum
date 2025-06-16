@@ -373,8 +373,8 @@ github.com/roadrunner-server/headers/v5 v5.1.7 h1:58mGvY0Zynas9nQ757ocDmNgfTC+GD
 github.com/roadrunner-server/headers/v5 v5.1.7/go.mod h1:fk/+csk7R/0TAfbydREZ+tPP9Kf88dVx2xXxQf76JZg=
 github.com/roadrunner-server/http/v5 v5.2.6 h1:5MOtWWt2uxv4XFaK7t5R4PLuh14llRN5R7ExkR3mTbQ=
 github.com/roadrunner-server/http/v5 v5.2.6/go.mod h1:DZH9IdEmzVc58TvRkg8k7iCMSImXmw1KjGphF1zE1uM=
-github.com/roadrunner-server/informer/v5 v5.1.7 h1:M9Qcm6l8ZyH21Dhuw2dz6PJg8PCOwSdkYtE9U6fSHWg=
-github.com/roadrunner-server/informer/v5 v5.1.7/go.mod h1:XtGePTyM6vaA7KrmG7q75v+4qnGGf0HIpd2YwfXmqV8=
+github.com/roadrunner-server/informer/v5 v5.1.8 h1:wC8JjouvxUWNHJdR70wd4W2sSEq0lF08mESEPi85mdQ=
+github.com/roadrunner-server/informer/v5 v5.1.8/go.mod h1:2Sbjo3D34W0bmeRU2h3GCi9VS5Ag4k1jgg6ADLLlMVA=
 github.com/roadrunner-server/jobs/v5 v5.1.7 h1:FIgkzPtsMin15xOwYdkBBxe+c3CCCzfLp+bvI7PKOjo=
 github.com/roadrunner-server/jobs/v5 v5.1.7/go.mod h1:+pC/3xNnlRVJotLmfMbTH37quZsF2jZqGAXYuwHVukk=
 github.com/roadrunner-server/kafka/v5 v5.2.3 h1:AoQco8vAlK0QWmyhq/ROdJrFouxx/cSC2Hr3mBBl7aQ=
